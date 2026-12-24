@@ -62,7 +62,7 @@
       <div class="tx"><div class="t1">Cài đặt và mở DuniCar</div><div class="t2">Chọn <b>DuniCar</b> làm màn hình chính khi được hỏi.</div></div></div>
   </div>
 
-  <a class="go" id="dl" href="https://github.com/xuanquy1188/dunicar/releases/latest/download/DuniCar.apk">
+  <a class="go" id="dl" href="DuniCar.apk?v=0.8.0">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
     Tải DuniCar
   </a>
@@ -70,18 +70,19 @@
 
   <div class="box"><b>Lưu ý:</b> bản này dành cho hộp <b>BS10</b>; máy khác có thể không cài được. Play Protect cảnh báo thì chọn <b>Vẫn cài</b>.</div>
 
-  <p class="foot"><a href="https://github.com/xuanquy1188/dunicar/releases">Các bản trước và nhật ký thay đổi</a></p>
 </main>
 <script>
-  // Lấy phiên bản, ngày và dung lượng của bản mới nhất; gọi hỏng thì giữ chữ có sẵn trong trang.
-  fetch("https://api.github.com/repos/xuanquy1188/dunicar/releases/latest")
+  // Đọc version.json cùng repo; hỏng thì giữ chữ có sẵn. Thêm ?v= vào link để khỏi tải nhầm bản cũ còn trong cache.
+  fetch("version.json", { cache: "no-store" })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (j) {
       if (!j) return;
-      if (j.tag_name) document.getElementById("ver").textContent = j.tag_name.replace(/^v/, "");
-      if (j.published_at) document.getElementById("day").textContent = new Date(j.published_at).toLocaleDateString("vi-VN");
-      var a = (j.assets || []).filter(function (x) { return x.name === "DuniCar.apk"; })[0];
-      if (a) document.getElementById("size").textContent = (a.size / 1048576).toFixed(1).replace(".", ",") + " MB";
+      if (j.version) {
+        document.getElementById("ver").textContent = j.version;
+        document.getElementById("dl").href = "DuniCar.apk?v=" + encodeURIComponent(j.version);
+      }
+      if (j.date) document.getElementById("day").textContent = j.date;
+      if (j.size) document.getElementById("size").textContent = (j.size / 1048576).toFixed(1).replace(".", ",") + " MB";
     })
     .catch(function () {});
 
