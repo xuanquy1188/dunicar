@@ -4,9 +4,11 @@ Launcher cho màn hình xe (hộp Android BS10).
 
 ## Tải bản mới nhất
 
-**[⬇ Tải DuniCar.apk](https://github.com/xuanquy1188/duni-car-releases/releases/latest/download/DuniCar.apk)**
+Trang cài: https://xuanquy1188.github.io/dunicar/
 
-Các bản trước và nhật ký thay đổi: [Releases](https://github.com/xuanquy1188/duni-car-releases/releases).
+**[⬇ Tải DuniCar.apk](https://github.com/xuanquy1188/dunicar/releases/latest/download/DuniCar.apk)**
+
+Các bản trước và nhật ký thay đổi: [Releases](https://github.com/xuanquy1188/dunicar/releases).
 
 ## Cài đặt
 
