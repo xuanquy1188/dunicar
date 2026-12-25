@@ -1,6 +1,7 @@
 {
-  "version": "0.8.6",
-  "date": "24/12/2026",
-  "size": 5782306,
-  "sha256": "ff8f60ae2a0dff1446c5575a4796e4962c09c783ec40a848c9bc050956345af0"
+  "version": "0.8.7",
+  "date": "25/12/2026",
+  "size": 41219930,
+  "sha256": "e4736862eeb7dd0665cfae280b7a2409b8a037dc479b7fd94c5bc8637a027262",
+  "notes": "Hiện chữ ngay khi nói, kiểm tra giọng chủ nhân song song. Thêm cập nhật Launcher trong Cài đặt. Khi chưa cài VM TPMS, màn hình chính chỉ hiện trang ứng dụng nhanh với một chấm."
 }
