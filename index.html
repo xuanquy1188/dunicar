@@ -50,19 +50,19 @@
   <div class="head">
     <img class="logo" src="logo.svg" alt="DuniCar">
     <p class="sub">Màn hình chính cho Android Box trên xe</p>
-    <span class="ver">Phiên bản <b id="ver">0.8.7</b> · <span id="day">25/12/2026</span></span>
+    <span class="ver">Phiên bản <b id="ver">0.8.7</b> · <span id="day">26/12/2026</span></span>
   </div>
 
   <div class="steps">
     <div class="st"><div class="rl"><span class="no">1</span><span class="ln"></span></div>
-      <div class="tx"><div class="t1">Tải file APK</div><div class="t2"><span id="size">5,5 MB</span>, mở trang này ngay trên Box cho nhanh.</div></div></div>
+      <div class="tx"><div class="t1">Tải file APK</div><div class="t2"><span id="size">39,4 MB</span>, mở trang này ngay trên Box cho nhanh.</div></div></div>
     <div class="st"><div class="rl"><span class="no">2</span><span class="ln"></span></div>
       <div class="tx"><div class="t1">Cho phép cài</div><div class="t2">Chrome hỏi thì bấm <b>Vẫn tải xuống</b>. Android hỏi thì bật <b>Cho phép từ nguồn này</b>.</div></div></div>
     <div class="st"><div class="rl"><span class="no">3</span></div>
       <div class="tx"><div class="t1">Cài đặt và mở DuniCar</div><div class="t2">Chọn <b>DuniCar</b> làm màn hình chính khi được hỏi.</div></div></div>
   </div>
 
-  <a class="go" id="dl" href="DuniCar.apk?v=0.8.7">
+  <a class="go" id="dl" href="DuniCar.apk?v=0.8.7&amp;h=7f5398ce5df9">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
     Tải DuniCar
   </a>
@@ -72,14 +72,14 @@
 
 </main>
 <script>
-  // Đọc version.json cùng repo; hỏng thì giữ chữ có sẵn. Thêm ?v= vào link để khỏi tải nhầm bản cũ còn trong cache.
+  // Đọc version.json cùng repo; hỏng thì giữ chữ có sẵn. [SỬA ngày 26/12/2026] Thêm đầu mã SHA-256 để không tải nhầm bản cũ cùng phiên bản.
   fetch("version.json", { cache: "no-store" })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (j) {
       if (!j) return;
       if (j.version) {
         document.getElementById("ver").textContent = j.version;
-        document.getElementById("dl").href = "DuniCar.apk?v=" + encodeURIComponent(j.version);
+        document.getElementById("dl").href = "DuniCar.apk?v=" + encodeURIComponent(j.version) + (j.sha256 ? "&h=" + encodeURIComponent(j.sha256.slice(0, 12)) : "");
       }
       if (j.date) document.getElementById("day").textContent = j.date;
       if (j.size) document.getElementById("size").textContent = (j.size / 1048576).toFixed(1).replace(".", ",") + " MB";
