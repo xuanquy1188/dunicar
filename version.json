@@ -1,7 +1,7 @@
 {
   "version": "0.8.7",
   "date": "26/12/2026",
-  "size": 41281510,
-  "sha256": "449119d06bf7f48c1e35f79817a9ae4be0b95c19a2766fe8bc6c491d2f53f002",
-  "notes": "Cài thủ công 0.8.7 mã 19. Với bản dùng chung, mở DuniCar một lần sau khi cài để giữ khóa VIETMAP trên Box cho các lần cập nhật sau."
+  "size": 41285606,
+  "sha256": "44ad1e04973d6109d2584caf19ba54cb5e40782ffe2e48ac043ddabb539565f5",
+  "notes": "Cài đè 0.8.7 mã 19 rồi mở DuniCar để tự kết nối VIETMAP. Cỡ chữ áp dụng toàn ứng dụng. Điều chỉnh biểu tượng và Thanh Menu trên màn hình chính."
 }
