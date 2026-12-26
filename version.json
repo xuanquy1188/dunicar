@@ -1,7 +1,7 @@
 {
   "version": "0.8.7",
   "date": "26/12/2026",
-  "size": 41277274,
-  "sha256": "7f5398ce5df9ba5b498871c7bea6b499bad7ab43a235c480ab2ac2bb19352cb0",
-  "notes": "Cài thủ công 0.8.7 mã 19. Tối ưu tìm địa điểm, dẫn đường, điều khiển nhạc và mic nổi. Vào Cài đặt → Bản đồ để nhập khóa VIETMAP của bạn hoặc kết nối máy chủ riêng."
+  "size": 41281510,
+  "sha256": "2e8920e2f0fff32bbb50d0718d9eceb10e26758aff5f420aa5c07bd610172993",
+  "notes": "Cài thủ công 0.8.7 mã 19. Tự kết nối VIETMAP khi tải bằng liên kết dùng chung. Giữ nguyên bố cục và cài đặt trên Box."
 }
