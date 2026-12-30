@@ -1,8 +1,8 @@
 {
-  "version": "0.8.10",
-  "versionCode": 24,
+  "version": "0.8.11",
+  "versionCode": 25,
   "size": 68049955,
-  "sha256": "94b6b44174216482678f76c60d24e6ef577b5ee7f9de8b4933d8c00371ebd3df",
-  "notes": "Nhi hiểu tốt hơn câu hỏi tiếp nối, chỉ đường, tìm nhạc, video và đọc tin. Thêm cách xưng hô, sắp xếp cài đặt theo chế độ Home và giữ bảng chỉnh thanh nổi khi chạm ra ngoài.",
+  "sha256": "9ccac40f5d93324d06f7a27361197d32f92fbd9e108cc5181b1a36d391c3d07c",
+  "notes": "Đưa nút Cài đặt và danh sách vào phía trong để dễ bấm trên màn xe. Nhi mở mic sớm hơn, giảm mất đầu câu. Thêm lựa chọn nhận giọng trên Box hoặc Google trong Cài đặt trợ lý.",
   "date": "30/12/2026"
 }
