@@ -1,8 +1,8 @@
 {
-  "version": "0.8.9",
-  "versionCode": 23,
-  "size": 68029475,
-  "sha256": "400b732754e33031ec436a5b68758f782abc40ac589b9f1490d7d1343b6386c2",
-  "notes": "Nhi nhận giọng tiếng Việt trực tiếp trên Box. Cải thiện điều khiển nhạc và nhường tiếng cho VIETMAP. Thêm Home toàn màn hình, thanh nổi và cảnh báo lốp. Giữ lại bản đồ và các tùy chỉnh khi cập nhật.",
+  "version": "0.8.10",
+  "versionCode": 24,
+  "size": 68049955,
+  "sha256": "94b6b44174216482678f76c60d24e6ef577b5ee7f9de8b4933d8c00371ebd3df",
+  "notes": "Nhi hiểu tốt hơn câu hỏi tiếp nối, chỉ đường, tìm nhạc, video và đọc tin. Thêm cách xưng hô, sắp xếp cài đặt theo chế độ Home và giữ bảng chỉnh thanh nổi khi chạm ra ngoài.",
   "date": "30/12/2026"
 }
