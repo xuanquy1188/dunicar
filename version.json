@@ -1,7 +1,8 @@
 {
-  "version": "0.8.7",
-  "date": "26/12/2026",
-  "size": 41285606,
-  "sha256": "44ad1e04973d6109d2584caf19ba54cb5e40782ffe2e48ac043ddabb539565f5",
-  "notes": "Cài đè 0.8.7 mã 19 rồi mở DuniCar để tự kết nối VIETMAP. Cỡ chữ áp dụng toàn ứng dụng. Điều chỉnh biểu tượng và Thanh Menu trên màn hình chính."
+  "version": "0.8.9",
+  "versionCode": 23,
+  "size": 68029475,
+  "sha256": "400b732754e33031ec436a5b68758f782abc40ac589b9f1490d7d1343b6386c2",
+  "notes": "Nhi nhận giọng tiếng Việt trực tiếp trên Box. Cải thiện điều khiển nhạc và nhường tiếng cho VIETMAP. Thêm Home toàn màn hình, thanh nổi và cảnh báo lốp. Giữ lại bản đồ và các tùy chỉnh khi cập nhật.",
+  "date": "30/12/2026"
 }
